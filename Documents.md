@@ -18,18 +18,25 @@ ALGOLIA_INDEX_NAME=ABCDE
 
 ### Modify `config.js`
 
-required All value.
+root 경로에 위치한 config.js를 본인의 정보에 맞춰 수정해주세요, 모든 값은 필수 값입니다.
 
 ```javascript
 module.exports = {
-  title: `SITE TITLE`,
-  author: 'NAME',
-  description: "site Description",
-  siteUrl: 'https://username.github.io',
+  title: `HUNDRED`, // 사이트의 제목
+  author: 'Junho Baik', // 사이트의 소유자
+  description: "Junho Baik's blog", // 사이트의 설명
+  siteUrl: 'https://junhobaik.github.io', // 사이트의 주소
+
+  // header config
   titleLogo: () => {
-    return require('./src/images/profile.png') // logo Image path
+    return require('./src/images/profile.png') // 로고 이미지의 경로
   },
-  titleLogoShow: true // header title logo display(false=none)
+  titleLogoShow: true, // 타이틀 로고의 출력 유무, boolean, default=false
+  bio: 'Hello World!', // 타이틀 제목 아래의 부제목
+  bioShow: true, // 부제목의 출력 유무, boolean, default=true
+
+  // addtional
+  googleAnalyticsTrackingId: 'UA-111111111-1', // 구글 애널리틱스 추적ID
 }
 ```
 
