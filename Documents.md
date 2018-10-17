@@ -5,17 +5,6 @@
 
 ## Basic Setting
 
-### Create `.env`
-
-Algolia Search를 사용하기 위함으로 Algolia에 가입하여 키 발급이 필요합니다.
-
-```
-ALGOLIA_APP_ID=ABCDE
-ALGOLIA_SEARCH_ONLY_API_KEY=ABCDE
-ALGOLIA_ADMIN_API_KEY=ABCDE
-ALGOLIA_INDEX_NAME=ABCDE
-```
-
 ### Modify `config.js`
 
 root 경로에 위치한 config.js를 본인의 정보에 맞춰 수정해주세요, 모든 값은 필수 값입니다.
@@ -37,6 +26,7 @@ module.exports = {
 
   // addtional
   googleAnalyticsTrackingId: 'UA-111111111-1', // 구글 애널리틱스 추적ID
+  disqusShortname: 'hundred-blog' // 댓글 기능을 위한 Disqus의 shortname
 }
 ```
 
