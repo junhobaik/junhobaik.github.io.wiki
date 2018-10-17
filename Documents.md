@@ -7,7 +7,8 @@
 
 ### Modify `config.js`
 
-root 경로에 위치한 config.js를 본인의 정보에 맞춰 수정해주세요, 모든 값은 필수 값입니다.
+root 경로에 위치한 config.js를 본인의 정보에 맞춰 수정해주세요,  
+additional 설정을 제외한 모든 값은 필수 값입니다.
 
 ```javascript
 module.exports = {
@@ -25,8 +26,8 @@ module.exports = {
   bioShow: true, // 부제목의 출력 유무, boolean, default=true
 
   // addtional
-  googleAnalyticsTrackingId: 'UA-111111111-1', // 구글 애널리틱스 추적ID
-  disqusShortname: 'hundred-blog' // 댓글 기능을 위한 Disqus의 shortname
+  googleAnalyticsTrackingId: 'UA-111111111-1', // 구글 애널리틱스 추적ID, 비활성화: ''
+  disqusShortname: 'hundred-blog' // 댓글 기능을 위한 Disqus의 shortname, 비활성화: ''
 }
 ```
 
