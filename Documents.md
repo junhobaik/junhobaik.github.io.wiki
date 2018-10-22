@@ -110,17 +110,16 @@ master 브랜치는 빌드된 파일이 gh-pages를 통해 배포되는 브랜�
 #### Theme list
 
 - basic
-- whiteTheme
+- white
+- ocean
+- modern
 
 ```scss
 /** theme (default: basic) */
 $theme: whiteTheme;
 /////////////////////////////
 
-$break-small: 50em;
-$break-medium: 70em;
-
-// ...
+...
 
 ```
 
