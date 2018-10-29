@@ -116,7 +116,7 @@ master 브랜치는 빌드된 파일이 gh-pages를 통해 배포되는 브랜�
 
 ```scss
 /** theme (default: basic) */
-$theme: whiteTheme;
+$theme: white;
 /////////////////////////////
 
 ...
