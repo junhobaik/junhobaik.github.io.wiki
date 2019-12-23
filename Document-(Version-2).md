@@ -30,7 +30,7 @@ Gatsby 정적 페이지 제작 프레임워크를 사용해 제작한 블로그.
 ## Install
 
 ```shell
-$ git clone -b develop https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
+$ git clone -b develop-v2 https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
 $ npm install
 ```
 
