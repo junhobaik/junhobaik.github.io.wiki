@@ -1,7 +1,31 @@
+- [Install](#install)
 - [Basic Setting](#basic-setting)
 - [Markdown YAML Front matter](#markdown-yaml-front-matter)
 - [Deploy](#deploy)
 - [Customize](#customize)
+
+Gatsby 정적 페이지 제작 프레임워크를 사용해 제작한 블로그.
+
+[gatsby-starter-default](http://gatsbyjs.github.io/gatsby-starter-default/)를 clone 으로 개발 시작.
+
+- 다른 사용자가 커스터마이징하여 사용할 수 있게 테마 형식으로 배포
+- `master` 브랜치는 build 된 파일로, 개발 브랜치는 `develop` 브랜치입니다.
+- Github Page 에 배포를 위해 제작되었습니다.
+- SEO 적용으로 구글 및 네이버 검색이 가능합니다.
+- 웹 표준 준수로 Safari 브라우저의 Reader Mode가 사용 가능합니다.
+- 반응형 웹으로 모바일에서도 쾌적하게 볼 수 있도록 제작하였습니다.
+- Google Analytics, Adsense를 사용할 수 있습니다.
+- RSS Feed 생성으로 RSS 구독 가능
+
+**Built with:**
+
+- Gatsby
+- React
+- Webpack
+- SASS (SCSS)
+- typography.js, Google Fonts
+- Google Analytics
+- Google AdSense
 
 ## Install
 
