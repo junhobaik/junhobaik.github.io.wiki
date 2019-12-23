@@ -3,6 +3,13 @@
 - [Deploy](#deploy)
 - [Customize](#customize)
 
+## Install
+
+```shell
+$ git clone -b develop https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
+$ npm install
+```
+
 ## Basic Setting
 
 ### Modify `config.js`
@@ -92,13 +99,32 @@ tags:
 
 ## Deploy
 
+배포 전 확인 할 사항
+
+- github repository 이름이 '**username**.github.io' 인지 확인하세요.
+- 현재 작업 중인 브랜치가 master 가 아닌지 확인하세요.
+  master 브랜치는 배포 전용 브랜치로 배포 시 빌드된 파일이 올라갑니다.  
+  처음 git clone 시 `develop` 브랜치가 기본 브랜치로 clone 되므로 여기에 다른 수정사항이 없었다면 `develop`에서 작업 중 일것입니다.
+
+**배포하기**
+
 `npm run deploy`
 
-gh-pages 모듈을 통해 배포됩니다.
+위 명령어를 실행하면 빌드가 실행되며 gh-pages 로 배포가 이루어집니다.
 
-지금 작업하는 브랜치는 gatsby-dev 브랜치이며 master 브랜치에서는 작업하지 않습니다.
+```shell
+...
 
-master 브랜치는 빌드된 파일이 gh-pages를 통해 배포되는 브랜치로 쓰입니다.
+success Building production JavaScript and CSS bundles — 14.759 s
+success Building static HTML for pages — 1.559 s — 76/76 115.44 pages/second
+info Done building in 23.422 sec
+
+Published
+```
+
+위와 같이 마지막으로 `Published`라는 문구가 출력되었다면 정상적으로 배포가 되었으며,  
+반영되기까지는 수십초 정도, 때로는 최대 수분의 시간이 소요됩니다.  
+`username.github.io` 주소로 들어가 확인해보시면 됩니다.
 
 ## Customize
 
