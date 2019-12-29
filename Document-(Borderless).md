@@ -1,4 +1,4 @@
-# "Borderless" Documents (ko)
+"Borderless" Documents (ko)
 
 - [Install](#install)
 - [Basic Settings](#basic-settings)
