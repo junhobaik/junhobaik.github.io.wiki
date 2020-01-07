@@ -1,3 +1,5 @@
+<br/>
+
 ## 'Borderless' Blog Theme. built with Gatsby
 
 - [junhobaik.github.io](https://junhobaik.github.io)
@@ -7,6 +9,9 @@
 
 - [Borderless Document (Korean)](<https://github.com/junhobaik/junhobaik.github.io/wiki/Document-(Borderless,-en)>)
 - [Borderless Document (English)](<https://github.com/junhobaik/junhobaik.github.io/wiki/Document-(Borderless)>)
+
+<br/>
+<br/>
 
 ## Old Blog. Built with Gatsby
 
