@@ -223,7 +223,7 @@ contents here...
 
 | Variable   | Description                                                                     |
 | ---------- | ------------------------------------------------------------------------------- |
-| `title`    | **(required)** Enter the title of the post, It must not start with `[`, `'`, `"`.    |
+| `title`    | **(required)** Enter the title of the post. If special characters are included, enclose them in `" "`.    |
 | `date`     | **(required)** Enter the creation date of this post                                        |
 | `tags`     | **(optional)** Enter tag for post                                          |
 | `keywords` | **(optional)** SEO meta keywords |
