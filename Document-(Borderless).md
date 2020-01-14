@@ -49,10 +49,10 @@ develop 브랜치에서 작업을 하시고, 배포 명령어를 통해 배포�
 
 - 해당 Repository를 Fork 한 후,
 
-1. `Setting > Option - Repository name`  
-   Repository의 이름을 "**username**.github.io"로 변경합니다.
 1. `Setting > Branches - Default branch`  
    기본 Branch를 변경합니다. **develop**를 선택하고 Update 버튼을 눌러 진행하세요.
+1. `Setting > Option - Repository name`  
+   Repository의 이름을 "**username**.github.io"로 변경합니다.  
 1. 이제 본인의 Repository를 Clone 합니다.
 1. `$ npm i` 명령어로 패키지 설치
 1. `$ npm start` 명령어로 개발 서버 시작  
