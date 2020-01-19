@@ -131,6 +131,7 @@ module.exports = {
 | disqusShortname                                  | String                       | 댓글 기능을 활성화 할 수 있습니다. disqus에서 site생성 후 해당 site의 shortname을 여기 입력합니다. 값을 비우면 댓글 기능이 비활성화됩니다. |
 | enableSocialShare                                | (필수) Boolean (true, false) | 게시물 하단의 게시글 소셜 공유 아이콘들을 표시할지 설정합니다. |
 | googleAnalytics                                  | String                       | 구글 애널리틱스를 활성화 할 수 있습니다. 본인의 TrackingID를 입력합니다. |
+| googleSearchConsole                                  | String                       | 구글 서치 콘솔의 소유권 확인을 위한 값입니다. 소유권 확인에서 HTML 태그 방식을 선택하고, 해당 태그에서 content 값을 여기에 추가합니다. ex.'w-K42k14_I4ApavKuVPbCRVV-GxlrqWxYoqO94KMbKo' |
 | googleAdsenseClient                              | String                       | GoogleAdsense를 활성화시 구글 애드센스의 Client 입력. 추가적으로 `./static/ads.txt`에서 Client에 해당하는 숫자를 본인의 Client의 숫자로 변경해주세요.        |
 | googleAdsenseSlot                                | String                       | GoogleAdsense를 활성화시 구글 애드센스의 Slot 입력.          |
 
