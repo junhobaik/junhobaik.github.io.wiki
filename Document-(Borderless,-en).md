@@ -132,6 +132,7 @@ module.exports = {
 | disqusShortname                                  | String                       | You can activate the comment function. After creating a site in disqus, enter the shortname of the site here. Emptying the value disables the comment feature. |
 | enableSocialShare                                | (required) Boolean (true, false) | Set whether to display post social sharing icons at the bottom of the post. |
 | googleAnalytics                                  | String                       | You can activate Google Analytics. Enter your TrackingID. |
+| googleSearchConsole                                  | String                       | ontent value in HTML tag of google search console ownership verification, ex.'w-K42k14_I4ApiQKuVPbCRVV-GxlrqWxYoqO04KDbKo' |
 | googleAdsenseClient                              | String                       | Client input of Google AdSense when activating GoogleAdsense. In addition, change the number corresponding to Client in `./static/ads.txt` to the number of your client.        |
 | googleAdsenseSlot                                | String                       | Enter Google AdSense Slot when activating GoogleAdsense.          |
 
