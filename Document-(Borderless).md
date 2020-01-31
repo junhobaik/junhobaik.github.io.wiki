@@ -61,7 +61,7 @@ develop 브랜치에서 작업을 하시고, 배포 명령어를 통해 배포�
 ### 2. **Clone**으로 시작하기
 
 ```shell
-$ git clone -b develop https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
+$ git clone -b develop --single-branch https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
 $ npm install
 ```
 
