@@ -61,7 +61,7 @@ The deploy command automatically deploys to the master branch, which does not ha
 ### 2. Use after the Repository **Clone**
 
 ```shell
-$ git clone -b develop https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
+$ git clone -b develop --single-branch https://github.com/junhobaik/junhobaik.github.io.git [SITE_DIRECTORY]
 $ npm install
 ```
 
