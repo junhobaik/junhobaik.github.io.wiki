@@ -88,6 +88,7 @@ module.exports = {
   /** Site MetaData (Required all)*/
   title: `Dev.White`,
   description: `Junho Baik's Development Blog`,
+  language: `ko-KR`,
   author: `Junho Baik`,
   siteUrl: 'https://junhobaik.github.io',
 
