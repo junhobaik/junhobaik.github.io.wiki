@@ -123,6 +123,7 @@ module.exports = {
 | title                                            | (필수) String                | 사이트의 제목이며, 각 페이지들의 제목에 들어갈 수 있고 Header에서의 Title입니다. |
 | description                                      | (필수) String                | 사이트의 설명                                                |
 | author                                           | (필수) String                | 사이트의 저자                                                |
+| language                                         | (필수) String                | 사이트의 기본 언어, 한국어의 경우 ko 또는 국가코드를 추가해 ko-KR로 표기 |
 | siteUrl                                          | (필수) String                | 해당 웹사이트의 주소를 입력. 배포 시에 해당 주소가 없으면 많은 오류가 발생할 수 있습니다. |
 | profileImageFileName                             | String                       | `./src/images`경로에 프로필 사진을 위치한 후 해당 이미지의 파일명을 입력합니다. Header의 Title 옆 이미지에 들어가며 입력값이 없을때는 랜덤한 이미지를 보여줍니다. |
 | comment, name, company, location, email, website | String                       | Home(index)페이지에서 좌측에 보일 개인정보입니다. 입력하지 않을 시 해당 항목을 출력되지 않으며 모든 값은 문자열로 입력합니다. |
