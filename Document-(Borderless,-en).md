@@ -90,6 +90,7 @@ module.exports = {
   title: `Dev.White`,
   description: `Junho Baik's Development Blog`,
   author: `Junho Baik`,
+  language: `en`,
   siteUrl: 'https://junhobaik.github.io',
 
   /** Header */
@@ -124,6 +125,7 @@ module.exports = {
 | title                                            | (required) String                | Title of the site. Title text in the header. Enter the title of each webpage. |
 | description                                      | (required) String                | Description of the site                                                |
 | author                                           | (required) String                | Author of the site                                               |
+| language                                         | (required) String                | Site default language. 'en' for English, 'en-US' is also possible by adding country code. |
 | siteUrl                                          | (required) String                | Enter the address of your website. If the address is not present at deployment time, many errors can occur. |
 | profileImageFileName                             | String                       | Locate your profile picture in the path `./src/images` and enter the filename of the image. It enters the image next to the title of the header. If there is no input, it shows a random image. |
 | comment, name, company, location, email, website | String                       | This is the personal information shown on the left side of the Home (index) page. If not entered, the item is not output and all values are entered as strings. |
