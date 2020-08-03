@@ -79,9 +79,9 @@ $ npm start
 
 본인에 맞게 기본 설정을 수정합니다.
 
-### Modify `./config.js`
+### Modify `./_config.js`
 
-`config.js`의 예제
+`_config.js`의 예제
 
 ```javascript
 module.exports = {
@@ -273,7 +273,7 @@ tags:
 배포 전 확인 사항
 
 1. Github 저장소 이름이 **username**.github.io가 맞는지 확인해주세요.
-1. `./config.js` 에서 siteUrl을 올바르게 작성했는지 확인해주세요.
+1. `./_config.js` 에서 siteUrl을 올바르게 작성했는지 확인해주세요.
 1. 혹시나 작업중인 브랜치가 master 브랜치가 아닌지 확인하세요. (해당 관련 설명은 Install 항목을 참고하세요)
 
 ```
