@@ -80,9 +80,9 @@ Check URL "localhost:8000"
 
 Modify the default settings for you.
 
-### Modify `./config.js`
+### Modify `./_config.js`
 
-`config.js` example
+`_config.js` example
 
 ```javascript
 module.exports = {
@@ -273,7 +273,7 @@ tags:
 Checklist before deploying
 
 1. Make sure your Github repository is named username.github.io.
-1. Make sure you have written siteUrl correctly in `./config.js`.
+1. Make sure you have written siteUrl correctly in `./_config.js`.
 1. Make sure the branch you are working with is not the master branch. (Please refer to the Install section for the relevant instructions)
 
 ```
