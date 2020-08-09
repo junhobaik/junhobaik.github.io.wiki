@@ -285,3 +285,33 @@ master 브랜치로 commit이 자동으로 이루어지며,
 반영되기까지는 수십초 정도, 때로는 최대 수분의 시간이 소요됩니다.
 
 이제 본인의 주소로 들어가 확인할 수 있습니다.
+
+## Update
+
+Borderless 테마 업데이트 방법.  
+자신이 수정한 코드가 있다면 업데이트를 추천하지 않습니다.
+
+```bash
+git fetch origin develop
+
+git merge --no-commit --no-ff origin/develop -X theirs
+
+git reset HEAD _config.js _posts/ _drafts/ README.md
+# _config, _posts, _drafts, README.md 파일 외 자신이 수정한 파일이 있다면 뒤에 해당 파일명을 추가해주세요.
+
+git clean -fd
+
+git commit -m 'Update'
+```
+
+위의 명령어를 순차적으로 실행해주세요.
+
+기존 코드에서 `_posts`, `_drafts` 폴더와 `_config.js`, `README.md` 파일 외 자신이 수정한 파일이 있고 해당 파일에 업데이트가 강제적으로 덮어쓰여지는 것을 방지하고 싶다면 `git reset HEAD _config.js _posts/ _drafts/ README.md` 명령어 뒤에 해당하는 파일 또는 폴더를 추가해주세요.
+
+```bash
+rm -rf node_modules/
+
+npm i
+```
+
+업데이트 후 위의 두 명령어로 모듈을 새로 설치해주기를 권장합니다.
